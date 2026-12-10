@@ -1,0 +1,37 @@
+MON QUOTIDIEN, appli Android
+============================
+
+Ce dossier contient tout pour fabriquer l'appli. Vous n'avez rien à installer
+sur un ordinateur : GitHub (gratuit) la fabrique pour vous.
+
+A faire une seule fois
+----------------------
+1. Créez un compte gratuit sur github.com.
+2. Cliquez sur "+" en haut à droite, puis "New repository".
+   Donnez un nom (par exemple mon-quotidien), laissez "Public" ou choisissez "Private", puis "Create repository".
+3. Sur la page du dépôt, cliquez sur "uploading an existing file".
+4. Sur votre ordinateur, ouvrez ce dossier décompressé et glissez-déposez TOUT
+   son contenu dans la page : les dossiers "www" et ".github" (dossier caché,
+   à afficher si besoin) et les fichiers package.json et capacitor.config.json.
+   Cliquez sur "Commit changes".
+
+Fabriquer l'appli
+-----------------
+5. Cliquez sur l'onglet "Actions". Le montage "Fabriquer l'appli Android"
+   démarre tout seul (sinon : cliquez dessus, puis "Run workflow").
+6. Attendez environ 5 à 10 minutes que la pastille devienne verte.
+7. Cliquez sur la ligne terminée, descendez jusqu'à "Artifacts" et téléchargez
+   "mon-quotidien-apk". Décompressez le .zip : vous obtenez app-debug.apk.
+
+Installer sur le téléphone
+--------------------------
+8. Envoyez app-debug.apk sur votre téléphone (câble USB, mail, Drive...).
+9. Ouvrez-le. Android demande d'autoriser l'installation depuis cette source :
+   acceptez, puis installez.
+
+A savoir
+--------
+- Fonctionne sans internet. Les données restent sur le téléphone.
+- Elles ne sont PAS synchronisées avec la version en ligne dans Claude : ce sont deux carnets séparés.
+- Si vous désinstallez l'appli ou effacez ses données, vos saisies sont perdues.
+- Ce fichier est une version de test (debug) : il ne peut pas être publié sur le Play Store.
